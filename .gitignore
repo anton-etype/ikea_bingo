@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+# Rådatasetet är stort (~134 MB) – checka inte in det.
+ikea-us-products-dataset/
+ikea-us-products-dataset.zip

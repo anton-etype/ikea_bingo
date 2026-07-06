@@ -1,0 +1,7 @@
+# Versala ord som INTE ska trigga en IKEA-kommentar även om de råkar
+# matcha ett produktnamn. Ett ord per rad, rader med # ignoreras.
+# Utöka efter era egna loggars vokabulär.
+LACK
+SY
+LEN
+ARV
